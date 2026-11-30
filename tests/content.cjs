@@ -11,7 +11,7 @@ for(const v of Object.values(b))for(const u of Object.values(v.units))for(const 
     assert.equal(m.mark(q,q.parts.map(p=>p.value+' wrongUnit').join('\n')).score,0);
     assert.equal(m.mark(q,'').score,0);
 }else{written++;assert.equal(m.mark(q,q.model).score,q.marks,q.q);assert.equal(m.mark(q,'').score,0);}}}
-assert.equal(Object.keys(b).length,4);assert.equal(count,1783);assert.equal(topics,159);assert.equal(written,453);
+assert.equal(Object.keys(b).length,4);assert.equal(count,2178);assert.equal(topics,179);assert.equal(written,536);
 assert.equal(calculations,270);
 let cases=0;for(const t of Object.keys(math.types))for(let seed=1;seed<=200;seed++){const q=math.generate(t,seed);assert(math.check(q,q.answer));cases++;}
 console.log(`PASS: ${count} questions, ${topics} topics, ${written} written models, ${calculations} calculations, ${cases} generated maths answers.`);

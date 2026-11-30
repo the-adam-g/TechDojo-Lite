@@ -29,7 +29,7 @@ async function boot(query='',file='index.html'){
    routes++;total+=topic.questions.length;w.close();
   }
  }
- assert.equal(total,1783);assert.equal(routes,159);
+ assert.equal(total,2178);assert.equal(routes,179);
  d=await boot('?page=training&s=aqa-a-biology-7402');let w=d.window;w.document.getElementById('select-none').click();w.document.getElementById('training-form').dispatchEvent(new w.Event('submit',{cancelable:true}));assert.match(w.document.getElementById('selection-error').textContent,/Select at least/);w.close();
  // A complete MCQ response and printable practice paper.
  d=await boot('?page=quiz&s=aqa-a-biology-7402&u=1&t=3.1.1');w=d.window;w.document.querySelector('.mode').click();w.document.querySelector('.option').click();assert(!w.document.getElementById('feedback').hidden);w.close();

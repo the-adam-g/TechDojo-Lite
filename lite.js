@@ -102,7 +102,7 @@ function renderPaper(paper,answers=false) {
 }
 async function boot(){try{
  const page=params.get('page')||'home';if(page==='maths'){renderMaths();return;}
- const response=await fetch('data/bank.json?v=4');if(!response.ok)throw Error('Could not load the question bank. Reload to try again.');const bank=await response.json();
+ const response=await fetch('data/bank.json?v=6');if(!response.ok)throw Error('Could not load the question bank. Reload to try again.');const bank=await response.json();
  if(page==='home'){renderHome(bank);addLiteSearch(bank);return;}
  if(page==='dojo'){document.title='My Lite dojo · TechDojo Lite';renderDojo(bank,params.get('tab'));return;}const s=params.get('s'),subject=bank[s];if(!subject)throw Error('That subject was not found.');
  document.title=subject.subtitle+' · TechDojo Lite';

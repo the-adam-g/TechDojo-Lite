@@ -280,7 +280,7 @@
             const params = new URLSearchParams(location.search);
             const sid = params.get('s');
             const uid = params.get('u');
-            const response = await fetch('data/bank.json');
+            const response = await fetch('data/bank.json?v=6');
             if (!response.ok) throw Error('The question bank could not be loaded.');
             const bank = await response.json();
             const unit = bank[sid]?.units?.[uid];
